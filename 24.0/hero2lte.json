@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": "1797242972",
+      "datetime": "1797275361",
       "filename": "lineage-24.0-20261214-UNOFFICIAL-hero2lte.zip",
-      "id": "23ca1ad45d140e73dd3bb3fc347d7c9d43cbf752f4960fd11a67580029ec671a",
+      "id": "c0c320467d94abe4ef493d14b222f2820da1ec9a83ae9debf90234b8a781ea8b",
       "romtype": "UNOFFICIAL",
-      "size": "1057559747",
-      "url": "https://github.com/ivanmeler/ota_provider/releases/download/hero2lte_lineage-24.0_1797242972/lineage-24.0-20261214-UNOFFICIAL-hero2lte.zip",
+      "size": "1057604982",
+      "url": "https://github.com/ivanmeler/ota_provider/releases/download/hero2lte_lineage-24.0_1797275361/lineage-24.0-20261214-UNOFFICIAL-hero2lte.zip",
       "version": "24.0"
     }
   ]
