@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": "1797100154",
-      "filename": "lineage-24.0-20261212-UNOFFICIAL-herolte.zip",
-      "id": "bc5c1f5a9a30ccccfa6e0e6d760ac2262acab1380b1f7e371b945b56610bdd0c",
+      "datetime": "1797277152",
+      "filename": "lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
+      "id": "c95184d5c53713ed26408c32d3da9dbc4e50bba31009bb919a63a553fbdafb91",
       "romtype": "UNOFFICIAL",
-      "size": "1057234660",
-      "url": "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1797100154/lineage-24.0-20261212-UNOFFICIAL-herolte.zip",
+      "size": "1057244424",
+      "url": "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1797277152/lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
       "version": "24.0"
     }
   ]
