@@ -1,13 +1,18 @@
-{
-  "response": [
-    {
-      "datetime": "1797277152",
-      "filename": "lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
-      "id": "c95184d5c53713ed26408c32d3da9dbc4e50bba31009bb919a63a553fbdafb91",
-      "romtype": "UNOFFICIAL",
-      "size": "1057244424",
-      "url": "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1797277152/lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
-      "version": "24.0"
-    }
-  ]
-}
+[
+  {
+    "datetime": 1797277152,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37,
+        "ota_property_files": "metadata:69:377,metadata.pb:514:314",
+        "sha256": "23230aa9de9db7c018a90352f2580175d2711b3eb37d66c299361d6bcd0f45ec",
+        "size": 1057244424,
+        "url": "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1797277152/lineage-24.0-20261214-UNOFFICIAL-herolte.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  }
+]
