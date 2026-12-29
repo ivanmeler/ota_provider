@@ -19,3 +19,7 @@ On device side changes either add overlay for `updater_server_url`or add prop ``
 e.g. ```lineage.updater.uri=https://raw.githubusercontent.com/ivanmeler/ota_provider/master/19.0/{device}.json```
 
 do note you can either hardcode {device} or leave it to updater to handle that tho in that case user might break otas by changing props
+
+LineageOS 24.0 and newer use the current Updater JSON format with the ZIP's
+SHA-256 checksum. Older versions keep the legacy `response` format. The
+`source release.sh <ota zip>` command is unchanged.
