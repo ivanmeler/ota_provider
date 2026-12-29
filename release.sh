@@ -23,7 +23,7 @@ RELASE_TAG=${DEVICE}_lineage-${VERSION}_${TIMESTAMP}
 
 URL="https://github.com/ivanmeler/ota_provider/releases/download/${RELASE_TAG}/${FILENAME}"
 
-if [ "${VERSION%%.*}" -ge 24 ]; then
+if [ "${VERSION%%.*}" -ge 23 ]; then
     SHA256=$(sha256sum "$ROM" | cut -f1 -d ' ')
     wrapped_response=$(jq -n \
         --argjson datetime "$TIMESTAMP" \
