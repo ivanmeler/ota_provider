@@ -23,3 +23,5 @@ do note you can either hardcode {device} or leave it to updater to handle that t
 LineageOS 24.0 and newer use the current Updater JSON format with the ZIP's
 SHA-256 checksum. Older versions keep the legacy `response` format. The
 `source release.sh <ota zip>` command is unchanged.
+Feeds are published to `master`, including when the script is run from the
+`lineage-24.0` branch, so existing OTA URLs keep working.
